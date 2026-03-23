@@ -1,0 +1,95 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+.idea/
+
+# Visual Studio user-specific files
+*.user
+*.rsuser
+*.suo
+*.sln.docstates
+*.userprefs
+
+# Build Lock files
+project.lock.json
+project.assets.json
+project.nuget.cache
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Local NuGet packages folder
+.nuget/
+
+# Entity Framework
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# Environment and configuration files
+appsettings.Development.json
+appsettings.Local.json
+appsettings.Production.json
+.env
+.env.local
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+
+# Rider
+.idea/
+.rider/
+*.sln.iml
+
+# ReSharper
+.resharper
+.resharper.user
+*.DotSettings.user
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+
+# dotnet publish directory
+publish/
+PublishProfiles/
+
+# Certificates
+*.pfx
+*.p12
+*.key
+*.pem

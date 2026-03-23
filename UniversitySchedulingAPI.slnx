@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UniversitySchedulingAPI.Tests/UniversitySchedulingAPI.Tests.csproj" />
+  <Project Path="UniversitySchedulingAPI/UniversitySchedulingAPI.csproj" />
+</Solution>
